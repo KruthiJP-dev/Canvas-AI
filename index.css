@@ -1,0 +1,21 @@
+.chat-bubble-user {
+    @apply bg-editorial-900 text-white rounded-2xl rounded-br-none;
+}
+
+.chat-bubble-model {
+    @apply bg-white text-editorial-900 rounded-2xl rounded-bl-none border border-stone-100;
+}
+
+/* Custom animation for placeholder */
+@keyframes placeholder-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.placeholder-pulse::placeholder {
+  animation: placeholder-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
